@@ -1,0 +1,13 @@
+{
+  "name": "threejs-activities-1.6-1.12",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "serve": "vite preview --port 5173"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0"
+  }
+}
